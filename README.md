@@ -1,4 +1,3 @@
 # Backend Development Workspace
-Created by Shamseldin Adam
-Purpose: To document my learning and projects in backend development.
-# Assignment-8
+## By: Shamseldin Adam
+This repository serves as my central hub for backend development coursework.
